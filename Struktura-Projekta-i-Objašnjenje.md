@@ -1,41 +1,5 @@
 Ova stranica opisuje organizaciju paketa i fajlova u projektu IntelliJ IDEA plugina. Projektna struktura je osmišljena tako da omogući jasno razdvajanje odgovornosti i lakše održavanje.
 
-
-src
-└── main
-    ├── kotlin
-    │   └── edu
-    │       └── raf
-    │           └── plugins
-    │               └── teacher
-    │                   ├── config
-    │                   │   └── Config.kt
-    │                   ├── models
-    │                   │   └── Comment.kt
-    │                   ├── observer
-    │                   │   ├── Publisher.kt
-    │                   │   └── Subscriber.kt
-    │                   ├── services
-    │                   │   └── CommentService.kt
-    │                   ├── ui
-    │                   │   └── CommentsView.kt
-    │                   └── utils
-    │                       └── ConstantsUtil.kt
-    ├── resources
-    │   ├── config
-    │   │   └── plugin-config.json
-    │   ├── image_urls
-    │   │   └── icon.png
-    │   └── META-INF
-    │       └── plugin.xml
-└── test
-    └── kotlin
-        └── edu
-            └── raf
-                └── plugins
-                    └── teacher
-                        └── services
-                            └── CommentServiceTest.kt
 📂 Objašnjenje paketa
 config
 Sadrži konfiguracione klase i konstante koje se koriste širom projekta. Na primer, Config.kt definiše početne vrednosti, putanje ili druge konfigurisane opcije.
