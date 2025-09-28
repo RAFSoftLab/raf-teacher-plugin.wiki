@@ -1,3 +1,1 @@
-[![alt](url)
-
-](https://postimg.cc/NLsnwQJw)
+![alt](https://i.postimg.cc/44VRVdpn/Nastavnicki-plugin-arhitektura.png)
